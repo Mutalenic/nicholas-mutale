@@ -88,7 +88,7 @@ export const projectsData: ProjectData[] = [
       "PostgreSQL",
       "Vanilla JS",
     ],
-    demoLink: "https://keelfine.app",
+    demoLink: "https://keelfin.app/",
     featured: true,
   },
 ];

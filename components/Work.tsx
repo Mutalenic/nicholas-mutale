@@ -110,6 +110,16 @@ const ProjectCard: React.FC<{ project: ProjectData; index: number }> = ({
                 </span>
               ))}
             </div>
+            {demoLink && (
+              <a
+                href={demoLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 transition-colors"
+              >
+                Visit Live Site <FiExternalLink size={14} />
+              </a>
+            )}
           </div>
         </div>
       </div>
