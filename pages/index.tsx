@@ -29,10 +29,10 @@ const Home: NextPage = () => {
           content="Full-Stack Engineer specializing in production Ruby on Rails and React — zero-downtime upgrades for government platforms, healthcare APIs serving real patients. Available for remote contract and full-time roles worldwide."
         />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nicholasmutale.com" />
-        <meta property="og:image" content="https://nicholasmutale.com/assets/Profile.jpg" />
+        <meta property="og:url" content="https://nicholasmutale.me" />
+        <meta property="og:image" content="https://nicholasmutale.me/assets/Profile.jpg" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="canonical" href="https://nicholasmutale.com" />
+        <link rel="canonical" href="https://nicholasmutale.me" />
         <link rel="icon" href="/favicon.ico" />
         <script
           type="application/ld+json"
@@ -44,7 +44,7 @@ const Home: NextPage = () => {
               jobTitle: 'Full-Stack Engineer',
               description:
                 'Full-Stack Engineer specializing in production Ruby on Rails and React, with production systems across government, healthcare, and e-commerce.',
-              url: 'https://nicholasmutale.com',
+              url: 'https://nicholasmutale.me',
               email: 'mailto:nicomutale@gmail.com',
               address: {
                 '@type': 'PostalAddress',
